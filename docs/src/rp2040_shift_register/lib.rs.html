@@ -6,12 +6,12 @@
 <a href=#6 id=6 data-nosnippet>6</a>#[allow(unused)]
 <a href=#7 id=7 data-nosnippet>7</a></span><span class="kw">pub use </span>sr74hc165n::SR74HC165N;
 <a href=#8 id=8 data-nosnippet>8</a>
-<a href=#9 id=9 data-nosnippet>9</a><span class="doccomment">/// Hardware abstraction for different shift registers. Currently only handles the 74HC165N (that's the only one I personally own)
+<a href=#9 id=9 data-nosnippet>9</a><span class="doccomment">/// Hardware abstraction for different 8-bit parallel-in 8-bit serial-out shift registers. Currently only handles the 74HC165N (that's the only one I personally own)
 <a href=#10 id=10 data-nosnippet>10</a></span><span class="kw">pub mod </span>shift_register {
 <a href=#11 id=11 data-nosnippet>11</a>
 <a href=#12 id=12 data-nosnippet>12</a>    <span class="kw">use </span>cortex_m::delay::Delay;
 <a href=#13 id=13 data-nosnippet>13</a>
-<a href=#14 id=14 data-nosnippet>14</a>    <span class="doccomment">/// Represents shift registers that need a clock pulse in order to read the next
+<a href=#14 id=14 data-nosnippet>14</a>    <span class="doccomment">/// Represents shift registers that need a clock pulse in order to read the next parallel input pin
 <a href=#15 id=15 data-nosnippet>15</a>    </span><span class="kw">pub trait </span>ClockedShiftRegister {
 <a href=#16 id=16 data-nosnippet>16</a>        <span class="doccomment">/// reads the serial pin from the shift register and returns the result
 <a href=#17 id=17 data-nosnippet>17</a>        </span><span class="kw">fn </span>read(<span class="kw-2">&amp;mut </span><span class="self">self</span>, delay: <span class="kw-2">&amp;mut </span>Delay) -&gt; u8;
