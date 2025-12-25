@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["shift_register"],"struct":["SR74HC165N"]};

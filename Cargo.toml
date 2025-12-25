@@ -1,0 +1,19 @@
+[package]
+name = "rp2040-shift-register"
+version = "0.1.0"
+edition = "2024"
+description = "a set of traits for shift registers using rp2040-hal. Right now only handles the SR74HC165N, but can be extended to other 8-bit parallel-in 8-bit serial-out shift registers"
+authors = ["ploiu"]
+license = "MIT"
+homepage = "https://github.com/ploiu/rp_2040_shift_register"
+
+[dependencies]
+cortex-m = "0.7.7"
+defmt = { version = "1.0.1", optional = true }
+embedded-hal = "1.0.0"
+rp2040-hal = { version = "0.11.0", features = ["rt", "critical-section-impl"] }
+
+[features]
+SR74HC165N = []
+default = ["SR74HC165N"]
+defmt = ["dep:defmt"]
